@@ -1,0 +1,133 @@
+[debug] [2025-11-12T11:20:46.310Z] ----------------------------------------------------------------------
+[debug] [2025-11-12T11:20:46.311Z] Command:       /usr/local/bin/node /usr/local/bin/firebase deploy
+[debug] [2025-11-12T11:20:46.311Z] CLI Version:   14.24.2
+[debug] [2025-11-12T11:20:46.311Z] Platform:      darwin
+[debug] [2025-11-12T11:20:46.311Z] Node Version:  v22.17.1
+[debug] [2025-11-12T11:20:46.311Z] Time:          Wed Nov 12 2025 08:20:46 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-11-12T11:20:46.311Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-12T11:20:46.394Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T11:20:46.395Z] > authorizing via signed-in user (jrapolonio7@gmail.com)
+[debug] [2025-11-12T11:20:46.395Z] [iam] checking project financa-na-pratica for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-11-12T11:20:46.395Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:20:46.395Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:20:46.396Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions [none]
+[debug] [2025-11-12T11:20:46.396Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions x-goog-quota-user=projects/financa-na-pratica
+[debug] [2025-11-12T11:20:46.396Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T11:20:47.404Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions 200
+[debug] [2025-11-12T11:20:47.404Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T11:20:47.404Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:20:47.404Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:20:47.405Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica [none]
+[debug] [2025-11-12T11:20:47.848Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica 200
+[debug] [2025-11-12T11:20:47.849Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica {"projectId":"financa-na-pratica","projectNumber":"580918899939","displayName":"Financa na pratica","name":"projects/financa-na-pratica","resources":{"hostingSite":"financa-na-pratica"},"state":"ACTIVE","etag":"1_bd426b24-4a21-47d3-a2e9-2ff516050e39"}
+[info] 
+[info] === Deploying to 'financa-na-pratica'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-11-12T11:20:47.856Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:20:47.856Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:20:47.857Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions [none]
+[debug] [2025-11-12T11:20:47.857Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-11-12T11:20:49.271Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions 200
+[debug] [2025-11-12T11:24:40.986Z] ----------------------------------------------------------------------
+[debug] [2025-11-12T11:24:40.987Z] Command:       /usr/local/bin/node /usr/local/bin/firebase deploy
+[debug] [2025-11-12T11:24:40.988Z] CLI Version:   14.24.2
+[debug] [2025-11-12T11:24:40.988Z] Platform:      darwin
+[debug] [2025-11-12T11:24:40.988Z] Node Version:  v22.17.1
+[debug] [2025-11-12T11:24:40.988Z] Time:          Wed Nov 12 2025 08:24:40 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-11-12T11:24:40.988Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-12T11:24:41.071Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T11:24:41.071Z] > authorizing via signed-in user (jrapolonio7@gmail.com)
+[debug] [2025-11-12T11:24:41.071Z] [iam] checking project financa-na-pratica for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-11-12T11:24:41.072Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:24:41.072Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:24:41.072Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions [none]
+[debug] [2025-11-12T11:24:41.072Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions x-goog-quota-user=projects/financa-na-pratica
+[debug] [2025-11-12T11:24:41.072Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T11:24:42.071Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions 200
+[debug] [2025-11-12T11:24:42.072Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T11:24:42.072Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:24:42.072Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:24:42.073Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica [none]
+[debug] [2025-11-12T11:24:42.579Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica 200
+[debug] [2025-11-12T11:24:42.579Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica {"projectId":"financa-na-pratica","projectNumber":"580918899939","displayName":"Financa na pratica","name":"projects/financa-na-pratica","resources":{"hostingSite":"financa-na-pratica"},"state":"ACTIVE","etag":"1_bd426b24-4a21-47d3-a2e9-2ff516050e39"}
+[info] 
+[info] === Deploying to 'financa-na-pratica'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-11-12T11:24:42.586Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:24:42.587Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:24:42.587Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions [none]
+[debug] [2025-11-12T11:24:42.587Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-11-12T11:24:43.907Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions 200
+[debug] [2025-11-12T11:33:17.953Z] ----------------------------------------------------------------------
+[debug] [2025-11-12T11:33:17.955Z] Command:       /usr/local/bin/node /usr/local/bin/firebase deploy
+[debug] [2025-11-12T11:33:17.955Z] CLI Version:   14.24.2
+[debug] [2025-11-12T11:33:17.955Z] Platform:      darwin
+[debug] [2025-11-12T11:33:17.955Z] Node Version:  v22.17.1
+[debug] [2025-11-12T11:33:17.955Z] Time:          Wed Nov 12 2025 08:33:17 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-11-12T11:33:17.955Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-12T11:33:18.038Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T11:33:18.039Z] > authorizing via signed-in user (jrapolonio7@gmail.com)
+[debug] [2025-11-12T11:33:18.039Z] [iam] checking project financa-na-pratica for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-11-12T11:33:18.039Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:33:18.039Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:33:18.040Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions [none]
+[debug] [2025-11-12T11:33:18.040Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions x-goog-quota-user=projects/financa-na-pratica
+[debug] [2025-11-12T11:33:18.040Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T11:33:19.170Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions 200
+[debug] [2025-11-12T11:33:19.170Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T11:33:19.171Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:33:19.171Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:33:19.171Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica [none]
+[debug] [2025-11-12T11:33:20.214Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica 200
+[debug] [2025-11-12T11:33:20.214Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica {"projectId":"financa-na-pratica","projectNumber":"580918899939","displayName":"Financa na pratica","name":"projects/financa-na-pratica","resources":{"hostingSite":"financa-na-pratica"},"state":"ACTIVE","etag":"1_bd426b24-4a21-47d3-a2e9-2ff516050e39"}
+[info] 
+[info] === Deploying to 'financa-na-pratica'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-11-12T11:33:20.221Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:33:20.221Z] Checked if tokens are valid: true, expires at: 1762949989239
+[debug] [2025-11-12T11:33:20.222Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions [none]
+[debug] [2025-11-12T11:33:20.222Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-11-12T11:33:21.815Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions 200
+[debug] [2025-11-12T14:43:02.230Z] ----------------------------------------------------------------------
+[debug] [2025-11-12T14:43:02.231Z] Command:       /usr/local/bin/node /usr/local/bin/firebase deploy
+[debug] [2025-11-12T14:43:02.231Z] CLI Version:   14.24.2
+[debug] [2025-11-12T14:43:02.231Z] Platform:      darwin
+[debug] [2025-11-12T14:43:02.231Z] Node Version:  v22.17.1
+[debug] [2025-11-12T14:43:02.231Z] Time:          Wed Nov 12 2025 11:43:02 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-11-12T14:43:02.231Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-12T14:43:02.313Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-12T14:43:02.314Z] > authorizing via signed-in user (jrapolonio7@gmail.com)
+[debug] [2025-11-12T14:43:02.314Z] [iam] checking project financa-na-pratica for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-11-12T14:43:02.314Z] Checked if tokens are valid: false, expires at: 1762949989239
+[debug] [2025-11-12T14:43:02.314Z] Checked if tokens are valid: false, expires at: 1762949989239
+[debug] [2025-11-12T14:43:02.314Z] > refreshing access token with scopes: []
+[debug] [2025-11-12T14:43:02.315Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-12T14:43:02.315Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-12T14:43:02.657Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-12T14:43:02.657Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-12T14:43:02.667Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions [none]
+[debug] [2025-11-12T14:43:02.667Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions x-goog-quota-user=projects/financa-na-pratica
+[debug] [2025-11-12T14:43:02.667Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T14:43:03.668Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions 200
+[debug] [2025-11-12T14:43:03.669Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/financa-na-pratica:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-11-12T14:43:03.669Z] Checked if tokens are valid: true, expires at: 1762962181658
+[debug] [2025-11-12T14:43:03.669Z] Checked if tokens are valid: true, expires at: 1762962181658
+[debug] [2025-11-12T14:43:03.670Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica [none]
+[debug] [2025-11-12T14:43:04.197Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica 200
+[debug] [2025-11-12T14:43:04.197Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/financa-na-pratica {"projectId":"financa-na-pratica","projectNumber":"580918899939","displayName":"Financa na pratica","name":"projects/financa-na-pratica","resources":{"hostingSite":"financa-na-pratica"},"state":"ACTIVE","etag":"1_bd426b24-4a21-47d3-a2e9-2ff516050e39"}
+[info] 
+[info] === Deploying to 'financa-na-pratica'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-11-12T14:43:04.203Z] Checked if tokens are valid: true, expires at: 1762962181658
+[debug] [2025-11-12T14:43:04.203Z] Checked if tokens are valid: true, expires at: 1762962181658
+[debug] [2025-11-12T14:43:04.203Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions [none]
+[debug] [2025-11-12T14:43:04.203Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-11-12T14:43:05.523Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/financa-na-pratica/versions 200
